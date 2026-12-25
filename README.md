@@ -1,12 +1,12 @@
 
  * Copyright © 2026 2Q Software Inc. All rights reserved.
  * U.S. Patent Pending — 2Q Software Inc.
- *
+ 
  * NOTICE: All information contained herein is, and remains the property of 2Q Software Inc.
  * The intellectual and technical concepts contained herein are proprietary to 2Q Software Inc.
- * Dissemination of this information or reproduction of this material is strictly forbidden
- * unless prior written permission is obtained from 2Q Software Inc.
- */
+ * Dissemination of this information or reproduction of this material is strictly forbidden unless prior written permission is obtained from 2Q Software Inc.
+
+
 
 # TFS Tri-Engine Suite — Multi-Cloud Marketplace Quickstart (AWS, Azure & GCP)
 
@@ -45,19 +45,19 @@ To ensure transparent verification without exposing proprietary engine internals
 ---
 ## Available Cloud Marketplace Listings
 
-## AWS Marketplace Listings (7-Day Free Trial)
+Deploy **TFS Tri-Engine Suite** directly through your existing cloud billing account with zero application code changes:
 
-- **TFS Tri-Engine Suite - Enterprise (Hopper, Blackwell & Rubin Edition):**  
-  [View on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-e6wu4saw6ejzu)
-- **TFS Tri-Engine Suite - Container Acceleration for GPU and DPU (Standard Edition):**  
-  [View on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-lpfjogdd2khby)
+| Cloud Provider | Edition | Starting Price | Link |
+| :--- | :--- | :--- | :--- |
+| **AWS Marketplace** (7-Day Free Trial) | Enterprise (Hopper, Blackwell & Rubin Edition) | Starting at $27.00/hr | [View on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-e6wu4saw6ejzu) |
+| **AWS Marketplace** (7-Day Free Trial) | Standard (Container Acceleration for GPU & DPU) | Starting at $2.99/hr | [View on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-lpfjogdd2khby) |
+| **Microsoft Azure Marketplace** | Enterprise (Hopper, Blackwell & Rubin Edition) | Starting at $27.00/hr | [View on Azure Marketplace](https://marketplace.microsoft.com/en-us/product/2qsoftwareinc1796928282349.tfs-container-acceleration-enterprise?tab=Overview) |
+| **Microsoft Azure Marketplace** | Standard (Container Acceleration) | Starting at $2.99/hr | [View on Azure Marketplace](https://marketplace.microsoft.com/en-us/product/2qsoftwareinc1796928282349.tfs-container-acceleration?tab=Overview) |
+| **Google Cloud Marketplace** (In Validation) | Standard & Enterprise (GKE) | $2.99/hr & $27.00/hr | [View GKE Quickstart](gke/README.md) |
 
-- **Microsoft Azure Marketplace (Live — AKS Cluster Extension):**
-  - [TFS Container Acceleration (Standard — $2.99/hr)](https://marketplace.microsoft.com/en-us/product/2qsoftwareinc1796928282349.tfs-container-acceleration?tab=Overview)
-  - [TFS Tri-Engine Suite - Enterprise ($27.00/hr)](https://marketplace.microsoft.com/en-us/product/2qsoftwareinc1796928282349.tfs-container-acceleration-enterprise?tab=Overview)
-  - See [`azure/README.md`](azure/README.md) for AKS verification steps.
-
-- **Google Cloud Marketplace (GKE Validation):** Standard ($2.99/hr) & Enterprise ($27.00/hr) — see [`gke/README.md`](gke/README.md)
+- **Executive Brief & Multi-Cloud Hub:** [marketplaces.2qsoftware.com](https://marketplaces.2qsoftware.com)
+- **Azure AKS Quickstart:** See [`azure/README.md`](azure/README.md)
+- **Google Cloud GKE Quickstart:** See [`gke/README.md`](gke/README.md)
 
 ---
 
