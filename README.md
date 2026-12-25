@@ -1,4 +1,4 @@
-/*
+
  * Copyright © 2026 2Q Software Inc. All rights reserved.
  * U.S. Patent Pending — 2Q Software Inc.
  *
@@ -8,7 +8,7 @@
  * unless prior written permission is obtained from 2Q Software Inc.
  */
 
-# TFS Tri-Engine Suite — AWS Marketplace Client Benchmark Harness
+# TFS Tri-Engine Suite — Multi-Cloud Marketplace Quickstart (AWS, Azure & GCP)
 
 **TFS Tri-Engine Suite** by **2Q Software Inc.** is a multi-architecture (`linux/amd64` and `linux/arm64`), VPC-isolated container acceleration utility for NVIDIA GPU and DPU clusters on AWS.
 
@@ -43,13 +43,21 @@ To ensure transparent verification without exposing proprietary engine internals
    Provided in pure, auditable Python 3 so engineers and reviewers can independently verify relative transport speedup (TCP/JSON loopback vs. local binary IPC) on any AWS instance. Because CPython adds ~15–25 µs of interpreter overhead per call, absolute Python-client round-trip times reflect user-space Python execution rather than native compiled C-ABI speed.
 
 ---
+## Available Cloud Marketplace Listings
 
-## Available AWS Marketplace Listings (7-Day Free Trial)
+## AWS Marketplace Listings (7-Day Free Trial)
 
 - **TFS Tri-Engine Suite - Enterprise (Hopper, Blackwell & Rubin Edition):**  
   [View on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-e6wu4saw6ejzu)
 - **TFS Tri-Engine Suite - Container Acceleration for GPU and DPU (Standard Edition):**  
   [View on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-lpfjogdd2khby)
+
+- **Microsoft Azure Marketplace (Live — AKS Cluster Extension):**
+  - [TFS Container Acceleration (Standard — $2.99/hr)](https://marketplace.microsoft.com/en-us/product/2qsoftwareinc1796928282349.tfs-container-acceleration?tab=Overview)
+  - [TFS Tri-Engine Suite - Enterprise ($27.00/hr)](https://marketplace.microsoft.com/en-us/product/2qsoftwareinc1796928282349.tfs-container-acceleration-enterprise?tab=Overview)
+  - See [`azure/README.md`](azure/README.md) for AKS verification steps.
+
+- **Google Cloud Marketplace (GKE Validation):** Standard ($2.99/hr) & Enterprise ($27.00/hr) — see [`gke/README.md`](gke/README.md)
 
 ---
 
